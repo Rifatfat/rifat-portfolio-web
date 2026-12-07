@@ -1,0 +1,10 @@
+node_modules/
+.codex-attachments/
+dist/
+.output/
+.nuxt/
+.env*
+!.env.example
+assets/portrait/*
+assets/projects/*
+assets/credentials/*
